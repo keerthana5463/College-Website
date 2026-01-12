@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>University Website Design</title>
+		<link rel="icon" type="image" href="th.jpeg">
+		<!-- style.css linking here -->
+		<link rel="stylesheet" href="style.css">
+		<!-- font family linking here -->
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+		<!-- font-awesome.min.css linking here -->
+		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+	</head>
+	<body>
+		<!-- header section strt -->
+		<section class="sub-header">
+			<!-- nav strt -->
+			<nav>
+				<div id="logo"><a href="index.html"><img src="university_logo.jpg" alt=""></a></div>
+				<div class="nav-links" id="navLinks">
+					<i class="fa fa-times" onclick="hideMenu()"></i>
+					<ul>
+						<li>
+							<a href="index.html">HOME</a>
+						</li>
+						<li>
+							<a href="About.html">ABOUT</a>
+						</li>
+						<li>
+							<a href="Course.html">COURSE</a>
+						</li>
+						<li>
+							<a href="Blog.html">BLOG</a>
+						</li>
+						<li>
+							<a href="Contact.html">CONTACT</a>
+						</li>
+					</ul>
+				</div>
+				<i class="fa fa-bars" onclick="showMenu()"></i>
+			</nav>
+			<!-- nav end -->
+			<h1>About Us</h1>
+		</section>
+		<!-- header section end -->
+		<!-- about us content strt -->
+		<section class="about-us">
+			<div class="row">
+				<div class="about-col">
+				  <h1>We are the world's largest University</h1>
+				  <p>We are committed to nurturing minds and shaping futures through quality education and a vibrant learning environment. Our institution offers a wide spectrum of programs—from Intermediate to Post-Graduation—designed to meet the evolving needs of students and industries. With modern infrastructure, inclusive campus culture, and a focus on holistic development, we empower students to grow academically, socially, and professionally.
+
+What truly defines us is our exceptional faculty. Our professors are more than educators—they are mentors, innovators, and lifelong learners who bring real-world experience into every classroom. With advanced qualifications and a passion for teaching, they guide students through hands-on learning, research, and career-building opportunities. Their dedication ensures that every student receives personalized support and inspiration to reach their full potential.</p>
+				  <a href="" class="hero-btn red-btn">EXPLORE NOW</a>
+				</div>
+				<div class="about-col">
+				   <img src="about_rep.jpg" alt="" height="300px">
+				</div>
+			</div>
+		</section>
+		
+		<!-- footer strt -->
+		<section class="footer">
+			<h1 style="color: aliceblue;">About Us</h1>
+			<p style="color: aliceblue;">We believe education should empower, inspire, and evolve with the times. Our institution offers a dynamic learning environment where students explore diverse disciplines—from science and commerce to technology and humanities—supported by modern infrastructure, interactive classrooms, and a vibrant campus culture. We are committed to nurturing not just academic excellence, but also personal growth, leadership, and innovation.</p>
+			<div class="icons">
+				<i class="fa fa-facebook"></i>
+				<i class="fa fa-twitter"></i>
+				<i class="fa fa-instagram"></i>
+				<i class="fa fa-linkedin"></i>
+			</div>
+			<!-- <p style="color: aliceblue;">Made by Jakkannagari Keerthana </p> -->
+		</section>
+		<footer>
+			&copy; 2025| Pace University
+		</footer>
+		<!-- footer end -->
+		<!-- Javascript for toggle menu -->
+		<script>
+			var navLinks = document.getElementById("navLinks");
+			function showMenu(){
+				navLinks.style.right = "0";
+			}
+			function hideMenu(){
+				navLinks.style.right = "-200px";
+			}
+		</script>
+	</body>
+</html>

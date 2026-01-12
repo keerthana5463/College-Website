@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>University Website Design</title>
+		<link rel="icon" type="image" href="th.jpeg">
+		<!-- style.css linking here -->
+		<link rel="stylesheet" href="style.css">
+		<!-- font family linking here -->
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+		<!-- font-awesome.min.css linking here -->
+		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+	</head>
+	<body>
+		<!-- header section strt -->
+		<section class="sub-header">
+			<!-- nav strt -->
+			<nav>
+				<div id="logo"><a href="index.html"><img src="university_logo.jpg" alt=""></a></div>
+				<div class="nav-links" id="navLinks">
+					<i class="fa fa-times" onclick="hideMenu()"></i>
+					<ul>
+						<li>
+							<a href="index.html">HOME</a>
+						</li>
+						<li>
+							<a href="About.html">ABOUT</a>
+						</li>
+						<li>
+							<a href="Course.html">COURSE</a>
+						</li>
+						<li>
+							<a href="Blog.html">BLOG</a>
+						</li>
+						<li>
+							<a href="Contact.html">CONTACT</a>
+						</li>
+					</ul>
+				</div>
+				<i class="fa fa-bars" onclick="showMenu()"></i>
+			</nav>
+			<!-- nav end -->
+			<h1>Our Courses</h1>
+		</section>
+		<!-- header section end -->
+
+		<!-- Course content strt -->
+		<section class="course">
+			<h1>Courses We Offer</h1>
+			<p>we offer a wide range of industry-relevant courses designed to ignite curiosity and build future-ready skills. Explore programs across science, technology, arts, and commerce—crafted for academic excellence and practical impact.</p>
+			<div class="row">
+				<div class="course-col">
+					<h3>Intermediate</h3>
+					<p>Begin your academic journey with confidence. Our Intermediate programs lay the foundation for future success by combining core subjects with essential life skills. Designed for students transitioning from school to college, these courses foster curiosity, discipline, and a deeper understanding of the world around them. Whether you're aiming for higher studies or exploring career options, this is your first step toward building a strong academic profile.</p>
+				</div>
+				<div class="course-col">
+					<h3>Degree</h3>
+					<p>Step into a world of possibilities with our Undergraduate Degree programs. These courses offer a balanced blend of theoretical knowledge and practical application across diverse disciplines. With a focus on innovation, research, and holistic development, our degree programs prepare students to meet the demands of a dynamic global workforce. Choose your path, sharpen your skills, and graduate with the confidence to lead and succeed.</p>
+				</div>
+				<div class="course-col">
+					<h3>Post-Graduation</h3>
+					<p>Advance your expertise and elevate your career with our Postgraduate programs. Tailored for graduates seeking specialization, these courses offer rigorous academic training, research opportunities, and industry-relevant insights. Whether you're pursuing academic excellence or preparing for leadership roles, our postgraduate curriculum empowers you to think critically, solve complex problems, and make meaningful contributions to your field.</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- Facilities -->
+		<section class="facilities">
+			<h1>Our Facilities</h1>
+			<p>we believe that a great education goes hand in hand with a great environment. Our campus is thoughtfully designed to inspire learning, encourage wellness, and foster community.</p>
+			<div class="row">
+				<div class="facilities-col">
+					<img src="lib_rep.jpg" alt="">
+					<h3>World Class Library</h3>
+					<p>Our library is a hub of knowledge, offering thousands of books, journals, and digital resources across disciplines. With quiet study zones, high-speed internet, and expert staff, it's the perfect space for research, learning, and academic growth.</p>
+				</div>
+				<div class="facilities-col">
+					<img src="bask_rep.jpg" alt="">
+					<h3>Largest Play Ground</h3>
+					<p>We take pride in our expansive playground—the largest in the region—designed for sports, fitness, and recreation. Whether it's football, cricket, athletics, or casual games, students enjoy a vibrant outdoor environment that promotes teamwork and well-being.</p>
+				</div>
+				<div class="facilities-col">
+					<img src="caf_rep.jpg" alt="">
+					<h3>Tasty and Healthy Food</h3>
+					<p>Our campus cafeteria serves a variety of delicious and nutritious meals, catering to diverse tastes and dietary needs. With hygienic kitchens and fresh ingredients, students enjoy food that fuels both body and mind—every day..</p>
+				</div>
+			</div>
+		</section>
+
+		
+		
+		<!-- footer strt -->
+		<section class="footer">
+			<h1 style="color: aliceblue;">About Us</h1>
+			<p style="color: aliceblue;">we believe education should empower, inspire, and evolve with the times. Our institution offers a dynamic learning environment where students explore diverse disciplines—from science and commerce to technology and humanities—supported by modern infrastructure, interactive classrooms, and a vibrant campus culture. We are committed to nurturing not just academic excellence, but also personal growth, leadership, and innovation.</p>
+			<div class="icons">
+				<i class="fa fa-facebook"></i>
+				<i class="fa fa-twitter"></i>
+				<i class="fa fa-instagram"></i>
+				<i class="fa fa-linkedin"></i>
+			</div>
+			<p style="color: aliceblue;">Made by 2025| Pace University </p>
+		</section>
+		
+		<!-- footer end -->
+		<!-- Javascript for toggle menu -->
+		<script>
+			var navLinks = document.getElementById("navLinks");
+			function showMenu(){
+				navLinks.style.right = "0";
+			}
+			function hideMenu(){
+				navLinks.style.right = "-200px";
+			}
+		</script>
+	</body>
+</html>

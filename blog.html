@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>University Website Design</title>
+		<link rel="icon" type="image" href="th.jpeg">
+		<link rel="stylesheet" href="style.css">
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+	</head>
+	<body>
+		<section class="sub-header">
+			<nav>
+				<div id="logo"><a href="index.html"><img src="university_logo.jpg" alt=""></a></div>
+				<div class="nav-links" id="navLinks">
+					<i class="fa fa-times" onclick="hideMenu()"></i>
+					<ul>
+						<li>
+							<a href="index.html">HOME</a>
+						</li>
+						<li>
+							<a href="About.html">ABOUT</a>
+						</li>
+						<li>
+							<a href="Course.html">COURSE</a>
+						</li>
+						<li>
+							<a href="Blog.html">BLOG</a>
+						</li>
+						<li>
+							<a href="Contact.html">CONTACT</a>
+						</li>
+					</ul>
+				</div>
+				<i class="fa fa-bars" onclick="showMenu()"></i>
+			</nav>
+			<h1>Our Certificate & Online Programs For 2025</h1>
+		</section>
+		<section class="blog-content">
+			<div class="row">
+				<div class="blog-left">
+					<img src="certificate.jpg" alt="">
+					<h2>Our Certificate & Online Programs For 2025</h2>
+					<p>In 2024, we’re expanding access to quality education through flexible, career-focused Certificate and Online Programs. Designed for students, professionals, and lifelong learners, these programs offer the convenience of remote learning without compromising academic rigor. Whether you're looking to upskill, explore a new field, or earn credentials alongside your job, our online offerings are tailored to meet diverse goals.</p>
+					<br>
+					<p>All programs are aligned with UGC-DEB guidelines and delivered by experienced faculty using interactive platforms. From Business Management and Computer Applications to Digital Marketing, Data Analytics, and Soft Skills, our curriculum blends theory with practical application—making you industry-ready from anywhere in the world.</p>
+					<br>
+					<p>All programs are delivered through interactive platforms and guided by experienced faculty, ensuring a rich learning experience from anywhere in the world. Our curriculum includes high-demand fields such as Business Management, Computer Applications, Digital Marketing, Data Analytics, Cybersecurity, and Soft Skills Development. Each course is aligned with UGC-DEB guidelines, ensuring national recognition and credibility</p>
+					<br>
+					<p>We also offer short-term certificate courses that focus on practical skills and industry readiness—ideal for students preparing for internships or job placements. With flexible schedules, live sessions, recorded lectures, and dedicated support, our online programs are built to fit your lifestyle and goals.</p>
+
+					<div class="comment-box">
+						<h3>Leave a comment</h3>
+						<form class="comment-form">
+							<input type="text" placeholder="Enter Name">
+							<input type="Email" placeholder="Enter Email">
+							<textarea rows="5" placeholder="Your Comment"></textarea>
+							<button type="Submit" class="hero-btn red-btn">POST COMMENT</button>
+						</form>
+					</div>
+				</div>
+				<div class="blog-right">
+					<h3>Post Categories</h3>
+					<div>
+						<span>Business Analytics</span>
+						<span>21</span>
+					</div>
+					<div>
+						<span>Data Science</span>
+						<span>29</span>
+					</div>
+					<div>
+						<span>Machine Learning</span>
+						<span>18</span>
+					</div>
+					<div>
+						<span>Computer Science</span>
+						<span>37</span>
+					</div>
+					<div>
+						<span>Automation Devices</span>
+						<span>45</span>
+					</div>
+					<div>
+						<span>Robotics</span>
+						<span>42</span>
+					</div>
+					<div>
+						<span>Game Development</span>
+						<span>23</span>
+					</div>
+				</div>
+			</div>
+		</section>
+
+	
+		
+		
+		<section class="footer">
+			<h4>About Us</h4>
+			<p>we believe education should empower, inspire, and evolve with the times. Our institution offers a dynamic learning environment where students explore diverse disciplines—from science and commerce to technology and humanities—supported by modern infrastructure, interactive classrooms, and a vibrant campus culture. We are committed to nurturing not just academic excellence, but also personal growth, leadership, and innovation.</p>
+			<div class="icons">
+				<i class="fa fa-facebook"></i>
+				<i class="fa fa-twitter"></i>
+				<i class="fa fa-instagram"></i>
+				<i class="fa fa-linkedin"></i>
+			</div>
+		</section>
+		<footer>
+			&copy; 2025| Pace University
+		</footer>
+		<script>
+			var navLinks = document.getElementById("navLinks");
+			function showMenu(){
+				navLinks.style.right = "0";
+			}
+			function hideMenu(){
+				navLinks.style.right = "-200px";
+			}
+		</script>
+	</body>
+</html>
